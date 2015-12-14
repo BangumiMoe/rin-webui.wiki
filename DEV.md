@@ -39,7 +39,7 @@ VueJS 用事件进行各个模块间通讯是非常方便，所以很多对象�
 
 #### 事件列表
 
-- UserSignInOK 用户登录成功事件[接收]，参数为用户对象(转发服务器端返回参数)
+- UserSignInOK 用户登录成功事件[接收]，参数为用户对象(转发服务器端返回参数)，页面启动的时候，如果Cookie保留了数据，也会发送一次
 - UserSignInFailed 用户登录失败事件[接收]，参数为失败消息（文本）
 - UserSignOutOK 用户注销成功事件[接收]，无参数
 - UserSignIn 用户登录事件[发送]，参数为 { username: XXX, email: XXX, password: XXX }
