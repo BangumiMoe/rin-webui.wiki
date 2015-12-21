@@ -75,11 +75,11 @@ export default {
 
 Torrent APIv2 主要变化是将用户、团队和 tag 信息在一次请求中返回结果。
 
-`/api/v2/torrent/page/:pageNum`
+`/api/v2/torrent/page/:pageNum?limit=LIMIT`
 
 `/api/v2/torrent/:torrent_id`
 
-`/api/v2/torrent/search?query=QUERY`
+`/api/v2/torrent/search?limit=LIMIT&p=PAGE&query=QUERY`
 
 hybridSearch 支持同时搜索 tag 和关键字，支持 and / or / not 方式查询，QUERY 举例：
 
