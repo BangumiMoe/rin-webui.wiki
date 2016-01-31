@@ -111,9 +111,17 @@ Bangumi APIv2 将 tag 信息在一次请求中返回结果。
 
 ### User APIv2
 
-User APIv2 的 session 请求将用户的团队，等待加入的团队在一次请求中返回结果。
+User APIv2 的请求将用户的团队，等待加入的团队在一次请求中返回结果。
 
 `/api/v2/user/session`
+
+`/api/v2/user/:user_id`
+
+### Team APIv2
+
+Team APIv2 的请求将团队 tag、团队成员，包含等待确认的团队成员在一次请求中返回结果。
+
+`/api/v2/team/:team_id`
 
 其他可能需要用到的部分之后更新。
 
