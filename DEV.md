@@ -70,7 +70,7 @@ export default {
 ## i18n
 
 * 显示文本，使用 {{ 'Text Message'|locale }}，会自动根据已经选定的语言进行切换。
-* 显示对象，使用 {{ object1|locale }}, 会自动查找对象内 object1.locale[ 语言 ] 进行显示，详细例子情况 app.vue 的 locale filter
+* 显示对象，使用 {{ object1|locale }}, 会自动查找对象内 object1.locale[ 语言 ] 进行显示，详细例子请看 app.vue 的 locale filter
 
 ## API
 
