@@ -82,9 +82,9 @@ Torrent APIv2 主要变化是将用户、团队和 tag 信息在一次请求中�
 
 `/api/v2/torrent/page/:pageNum?limit=LIMIT`
 
-`/api/v2/torrent/user/:user_id`
+`/api/v2/torrent/user/:user_id?p=PAGE&limit=LIMIT`
 
-`/api/v2/torrent/team/:team_id`
+`/api/v2/torrent/team/:team_id?p=PAGE&limit=LIMIT`
 
 `/api/v2/torrent/:torrent_id`
 
