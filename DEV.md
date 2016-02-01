@@ -127,6 +127,14 @@ Team APIv2 的请求将团队 tag、团队成员，包含等待确认的团队�
 
 `/api/v2/team/:team_id`
 
+### Bangumi APIv2
+
+以下两个 API 是获取近期（3 个月内）用户新发布的种子所关联的番组，返回一个 JSON 数组。
+
+`/api/v2/bangumi/user/:user_id`
+
+`/api/v2/bangumi/team/:team_id`
+
 其他可能需要用到的部分之后更新。
 
 [travis-url]: https://travis-ci.org/BangumiMoe/rin-webui
