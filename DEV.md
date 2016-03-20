@@ -88,8 +88,10 @@ Torrent APIv2 主要变化是将用户、团队和 tag 信息在一次请求中�
 
 `/api/v2/torrent/:torrent_id`
 
-`/api/v2/torrent/search?limit=LIMIT&p=PAGE&query=QUERY`
+`/api/v2/torrent/search?limit=LIMIT&p=PAGE&query=QUERY`   
 
+`/api/v2/torrent/suggest?query=QUERY`     
+ 
 hybridSearch 支持同时搜索 tag 和关键字，支持 and / or / not 方式查询，QUERY 举例：
 
 * `"WORST ONE"|Asterisk` 同时查询两部类似的番，使用 `|` 操作符；
@@ -104,6 +106,11 @@ hybridSearch 支持同时搜索 tag 和关键字，支持 and / or / not 方式�
 
 * 执行优先顺序：or > not > and
 
+API 会保存两个月内用户查询操作的每次 query 。    
+
+suggest 可以根据 QUERY 参数对保存的用户 query 进行关键词匹配，返回不多于五条的搜索建议。    
+
+在返回的数据中，tags 为 query 中 tag 的详细信息，count 为两个月内 query 被搜索的频度。    
 
 ### Bangumi APIv2
 
