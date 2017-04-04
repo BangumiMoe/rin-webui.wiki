@@ -144,3 +144,9 @@ Team APIv2 的请求将团队 tag、团队成员，包含等待确认的团队�
 
 [travis-url]: https://travis-ci.org/BangumiMoe/rin-webui
 [travis-image]: http://img.shields.io/travis/BangumiMoe/rin-webui.svg
+
+### RSS v2
+
+RSS v2 新增了对 hybridSearch 的支持
+
+`/rss/search/:QUERY`
